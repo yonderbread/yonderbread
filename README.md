@@ -31,4 +31,7 @@ I build modern, high-performance websites for small businesses.
 
 ---
 
-<sub>Ready to build your website? [Get in touch](mailto:jwhittle001@outlook.com)</sub>
+<sub>Ready to build your website? 
+[Learn more on my website](https://www.whittlesolutions.xyz) or [shoot me an email](mailto:jwhittle001@outlook.com)
+
+</sub>
