@@ -1,6 +1,6 @@
 ### About
 
-I build modern, high-performance websites for small businesses. From concept to deployment in under 24 hours, with free hosting included.
+I build modern, high-performance websites for small businesses.
 
 ---
 
